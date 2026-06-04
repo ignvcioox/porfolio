@@ -38,7 +38,7 @@ export const ProjectsImage = ({ images, title }: Props) => {
         <React.Fragment>
           <Button
             size='icon'
-            className='invisible absolute inset-y-0 left-2 my-auto cursor-pointer opacity-0 transition-all duration-500 group-hover/image:visible group-hover/image:opacity-100'
+            className='absolute inset-y-0 left-2 my-auto cursor-pointer opacity-100 transition-all duration-500 md:invisible md:opacity-0 md:group-hover/image:visible md:group-hover/image:opacity-100'
             onClick={handlePrev}
             aria-label='Imagen Anterior'
           >
@@ -47,14 +47,14 @@ export const ProjectsImage = ({ images, title }: Props) => {
 
           <Button
             size='icon'
-            className='invisible absolute inset-y-0 right-2 my-auto cursor-pointer opacity-0 transition-all duration-500 group-hover/image:visible group-hover/image:opacity-100'
+            className='absolute inset-y-0 right-2 my-auto cursor-pointer opacity-100 transition-all duration-500 md:invisible md:opacity-0 md:group-hover/image:visible md:group-hover/image:opacity-100'
             onClick={handleNext}
             aria-label='Siguiente Imagen'
           >
             <ChevronRight className='size-5' />
           </Button>
 
-          <div className='bg-primary/75 group-hover/image:bg-primary/90 absolute inset-x-0 bottom-2 mx-auto flex w-max gap-1.5 rounded-full px-2 py-1.5 transition-all duration-500'>
+          <div className='bg-primary/75 md:group-hover/image:bg-primary/90 absolute inset-x-0 bottom-2 mx-auto flex w-max gap-1.5 rounded-full px-2 py-1.5 transition-all duration-500'>
             {images.map((_, index) => (
               <Button
                 key={index}
@@ -64,7 +64,7 @@ export const ProjectsImage = ({ images, title }: Props) => {
                 aria-current={currentIndex === index ? 'true' : undefined}
                 className={cn('h-1.5 cursor-pointer', {
                   'w-4 bg-emerald-400': currentIndex === index,
-                  'w-2 bg-white/60 group-hover/image:bg-zinc-500 hover:group-hover/image:bg-zinc-400':
+                  'w-2 bg-white/60 md:group-hover/image:bg-zinc-500 hover:md:group-hover/image:bg-zinc-400':
                     currentIndex !== index,
                 })}
               />

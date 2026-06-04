@@ -94,7 +94,7 @@ export const Hero = () => {
               src='/avatar.webp'
               alt='Benjamin - Software Developer'
               fill
-              sizes='(min-width: 1024px) 320px, 0px'
+              sizes='(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'
               className='object-cover object-center'
               priority
             />

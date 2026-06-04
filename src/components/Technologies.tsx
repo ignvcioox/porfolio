@@ -58,6 +58,11 @@ export function Technologies() {
                 y: -5,
                 transition: { duration: 0.12, ease: 'easeOut' },
               }}
+              whileTap={{
+                scale: 1.1,
+                y: -5,
+                transition: { duration: 0.12, ease: 'easeOut' },
+              }}
               className='group flex transform-gpu cursor-pointer flex-col items-center gap-3 will-change-transform'
             >
               <div className='flex size-16 items-center justify-center rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-4 transition-colors duration-300 group-hover:border-emerald-500/50 group-hover:bg-zinc-900'>
